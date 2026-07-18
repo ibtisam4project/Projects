@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ibtisam Academy — Learn With a Smile. Anytime, anywhere. Join 50,000+ students with live classes, certified instructors, and 1,200+ courses.">
+  <meta name="keywords" content="Ibtisam Academy, online education, e-learning, courses, live classes, certified instructors, EdTech">
+  <meta name="author" content="Ibtisam Academy">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ibtisam Academy — Learn Without Limits">
+  <meta property="og:description" content="Learn With a Smile — Anytime, Anywhere. Live classes, 1,200+ courses, and certified instructors.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&h=630&fit=crop">
+  <meta property="og:url" content="https://ibtisam-academy.vercel.app">
+  <meta property="og:site_name" content="Ibtisam Academy">
+
+  <title>Ibtisam Academy — Learn Without Limits</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Ibtisam Academy — Home">
+        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+        <span>Ibtisam Academy</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li><a href="#home" class="navbar__link active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#courses" class="navbar__link">Courses</a></li>
+          <li><a href="#testimonials" class="navbar__link">Testimonials</a></li>
+          <li><a href="#pricing" class="navbar__link">Pricing</a></li>
+          <li><a href="#faq" class="navbar__link">FAQ</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn--accent navbar__cta">Enroll Now</a>
+      </nav>
+    </div>
+    <div class="navbar__overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero section" id="home">
+      <div class="hero__blobs" aria-hidden="true">
+        <span class="blob blob--primary"></span>
+        <span class="blob blob--secondary"></span>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__content" data-aos="fade-up">
+          <p class="hero__eyebrow"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Welcome to Ibtisam Academy</p>
+          <h1 class="hero__title">Learn With a Smile — Anytime, Anywhere</h1>
+          <p class="hero__subtitle">Unlock your potential with live classes, expert instructors, and a vibrant learning community designed to help you succeed.</p>
+          <div class="hero__actions">
+            <a href="#courses" class="btn btn--primary">Explore Courses</a>
+            <a href="#about" class="btn btn--outline"><i class="fa-solid fa-play" aria-hidden="true"></i> Watch Demo</a>
+          </div>
+          <div class="hero__trust">
+            <div class="hero__avatars" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="" width="40" height="40" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="" width="40" height="40" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="" width="40" height="40" loading="lazy">
+            </div>
+            <p>Trusted by <strong>50,000+</strong> students worldwide</p>
+          </div>
+        </div>
+        <div class="hero__visual" data-aos="fade-left" data-aos-delay="150">
+          <div class="hero__image-wrap glass-card">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=600&fit=crop"
+              alt="Students learning online with laptops in a bright collaborative space"
+              class="hero__image"
+              width="800"
+              height="600"
+              loading="eager"
+            >
+          </div>
+          <div class="hero__badge glass-card">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <div>
+              <strong>4.9/5</strong>
+              <span>Student Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="section__blobs" aria-hidden="true">
+        <span class="blob blob--primary"></span>
+        <span class="blob blob--secondary"></span>
+        <span class="blob blob--primary blob--sm"></span>
+      </div>
+      <div class="container about__grid">
+        <div class="about__image-col" data-aos="fade-right">
+          <div class="about__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=700&h=500&fit=crop"
+              alt="Instructor teaching students in a modern classroom setting"
+              class="about__image"
+              width="700"
+              height="500"
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="about__content" data-aos="fade-left">
+          <span class="section__label">About Us</span>
+          <h2 class="section__title">Empowering Learners With Joy &amp; Excellence</h2>
+          <p class="about__text">At Ibtisam Academy, we believe education should feel inspiring — not intimidating. Our mission is to make world-class learning accessible, engaging, and genuinely enjoyable for everyone, everywhere.</p>
+          <ul class="about__highlights">
+            <li class="about__highlight glass-card">
+              <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+              <div>
+                <h3>Mission-Driven</h3>
+                <p>Quality education that transforms lives and careers.</p>
+              </div>
+            </li>
+            <li class="about__highlight glass-card">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              <div>
+                <h3>Global Reach</h3>
+                <p>Students from 80+ countries learning together.</p>
+              </div>
+            </li>
+            <li class="about__highlight glass-card">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+              <div>
+                <h3>Industry Recognized</h3>
+                <p>Certificates valued by top employers worldwide.</p>
+              </div>
+            </li>
+            <li class="about__highlight glass-card">
+              <i class="fa-solid fa-heart" aria-hidden="true"></i>
+              <div>
+                <h3>Student-Centered</h3>
+                <p>Personalized paths that adapt to your goals.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES / COURSES ========== -->
+    <section class="features section" id="courses">
+      <div class="section__blobs" aria-hidden="true">
+        <span class="blob blob--secondary"></span>
+        <span class="blob blob--primary"></span>
+        <span class="blob blob--secondary blob--sm"></span>
+      </div>
+      <div class="container">
+        <div class="section__header" data-aos="fade-up">
+          <span class="section__label">Why Choose Us</span>
+          <h2 class="section__title">Everything You Need to Succeed</h2>
+          <p class="section__desc">Powerful tools and resources designed to make your learning journey seamless and rewarding.</p>
+        </div>
+        <div class="features__grid">
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="feature-card__icon"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
+            <h3>Live Classes</h3>
+            <p>Interactive sessions with real-time Q&amp;A and expert instructors.</p>
+          </article>
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card__icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
+            <h3>1000+ Courses</h3>
+            <p>Extensive library covering tech, business, design, and more.</p>
+          </article>
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card__icon"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+            <h3>Certified Instructors</h3>
+            <p>Learn from industry professionals with proven track records.</p>
+          </article>
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-card__icon"><i class="fa-solid fa-infinity" aria-hidden="true"></i></div>
+            <h3>Lifetime Access</h3>
+            <p>Revisit course materials anytime — your progress never expires.</p>
+          </article>
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-card__icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+            <h3>Mobile Learning</h3>
+            <p>Study on the go with our fully responsive mobile platform.</p>
+          </article>
+          <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-card__icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+            <h3>Community Support</h3>
+            <p>Connect with peers, mentors, and study groups worldwide.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATISTICS ========== -->
+    <section class="stats section" id="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="stat-card__icon"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+            <span class="stat-card__number" data-target="50000" data-suffix="+">0</span>
+            <span class="stat-card__label">Students</span>
+          </div>
+          <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-card__icon"><i class="fa-solid fa-book" aria-hidden="true"></i></div>
+            <span class="stat-card__number" data-target="1200" data-suffix="+">0</span>
+            <span class="stat-card__label">Courses</span>
+          </div>
+          <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-card__icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+            <span class="stat-card__number" data-target="300" data-suffix="+">0</span>
+            <span class="stat-card__label">Instructors</span>
+          </div>
+          <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <span class="stat-card__number" data-target="95" data-suffix="%">0</span>
+            <span class="stat-card__label">Success Rate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="section__blobs" aria-hidden="true">
+        <span class="blob blob--primary"></span>
+        <span class="blob blob--secondary"></span>
+      </div>
+      <div class="container">
+        <div class="section__header" data-aos="fade-up">
+          <span class="section__label">Testimonials</span>
+          <h2 class="section__title">What Our Students Say</h2>
+          <p class="section__desc">Real stories from learners who transformed their careers with Ibtisam Academy.</p>
+        </div>
+
+        <div class="testimonials__slider" data-aos="fade-up">
+          <div class="testimonials__track" id="testimonialTrack">
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop&crop=face" alt="Sarah Mitchell" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">Sarah Mitchell</h3>
+                  <p class="testimonial-card__role">UX Designer at Google</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"Ibtisam Academy completely changed my career trajectory. The live classes and community support made learning feel personal and fun."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=face" alt="James Okonkwo" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">James Okonkwo</h3>
+                  <p class="testimonial-card__role">Software Engineer at Stripe</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"The instructors are world-class. I went from beginner to landing my dream job in just 8 months. Worth every penny."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop&crop=face" alt="Aisha Rahman" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">Aisha Rahman</h3>
+                  <p class="testimonial-card__role">Marketing Director at HubSpot</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"Flexible, affordable, and genuinely enjoyable. Ibtisam Academy lives up to its name — I always finish sessions with a smile."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Carlos Mendez" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">Carlos Mendez</h3>
+                  <p class="testimonial-card__role">Data Analyst at Amazon</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"The mobile learning experience is seamless. I studied during my commute and earned my certificate in record time."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" alt="Emily Chen" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">Emily Chen</h3>
+                  <p class="testimonial-card__role">Product Manager at Meta</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"Best investment I've made in myself. The Pro plan gave me access to mentorship that accelerated my growth tenfold."</blockquote>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-card__header">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&h=100&fit=crop&crop=face" alt="David Kim" class="testimonial-card__avatar" width="56" height="56" loading="lazy">
+                <div>
+                  <h3 class="testimonial-card__name">David Kim</h3>
+                  <p class="testimonial-card__role">Freelance Web Developer</p>
+                </div>
+              </div>
+              <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">"Lifetime access means I can revisit lessons whenever I need a refresher. The community forums are incredibly helpful too."</blockquote>
+            </article>
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="testimonials__btn" id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button class="testimonials__btn" id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="pricing section" id="pricing">
+      <div class="section__blobs" aria-hidden="true">
+        <span class="blob blob--primary"></span>
+        <span class="blob blob--secondary"></span>
+        <span class="blob blob--primary blob--sm"></span>
+      </div>
+      <div class="container">
+        <div class="section__header" data-aos="fade-up">
+          <span class="section__label">Pricing</span>
+          <h2 class="section__title">Choose Your Learning Plan</h2>
+          <p class="section__desc">Flexible plans for every learner. Switch or cancel anytime.</p>
+        </div>
+
+        <div class="pricing__toggle-wrap" data-aos="fade-up">
+          <span class="pricing__toggle-label" id="monthlyLabel">Monthly</span>
+          <button class="pricing__toggle" id="pricingToggle" role="switch" aria-checked="false" aria-label="Toggle yearly pricing">
+            <span class="pricing__toggle-knob"></span>
+          </button>
+          <span class="pricing__toggle-label" id="yearlyLabel">Yearly <em class="pricing__save">Save 20%</em></span>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="pricing-card glass-card" data-aos="fade-up" data-aos-delay="0">
+            <h3 class="pricing-card__name">Basic</h3>
+            <p class="pricing-card__desc">Perfect for getting started</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount" data-monthly="19" data-yearly="15">$19</span>
+              <span class="pricing-card__period">/month</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li><i class="fa-solid fa-check"></i> Access to 200+ courses</li>
+              <li><i class="fa-solid fa-check"></i> Community forum access</li>
+              <li><i class="fa-solid fa-check"></i> Mobile app access</li>
+              <li><i class="fa-solid fa-check"></i> Email support</li>
+              <li class="pricing-card__feature--muted"><i class="fa-solid fa-xmark"></i> Live classes</li>
+              <li class="pricing-card__feature--muted"><i class="fa-solid fa-xmark"></i> Certificates</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Get Started</a>
+          </article>
+
+          <article class="pricing-card glass-card pricing-card--popular" data-aos="fade-up" data-aos-delay="100">
+            <span class="pricing-card__badge">Most Popular</span>
+            <h3 class="pricing-card__name">Pro</h3>
+            <p class="pricing-card__desc">Best for serious learners</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount" data-monthly="49" data-yearly="39">$49</span>
+              <span class="pricing-card__period">/month</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li><i class="fa-solid fa-check"></i> Access to all 1,200+ courses</li>
+              <li><i class="fa-solid fa-check"></i> Live interactive classes</li>
+              <li><i class="fa-solid fa-check"></i> Verified certificates</li>
+              <li><i class="fa-solid fa-check"></i> Priority support</li>
+              <li><i class="fa-solid fa-check"></i> Download for offline</li>
+              <li><i class="fa-solid fa-check"></i> 1-on-1 mentor session/month</li>
+            </ul>
+            <a href="#contact" class="btn btn--accent btn--block">Get Started</a>
+          </article>
+
+          <article class="pricing-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="pricing-card__name">Premium</h3>
+            <p class="pricing-card__desc">For teams and organizations</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount" data-monthly="99" data-yearly="79">$99</span>
+              <span class="pricing-card__period">/month</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li><i class="fa-solid fa-check"></i> Everything in Pro</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited mentor sessions</li>
+              <li><i class="fa-solid fa-check"></i> Team dashboard (up to 10)</li>
+              <li><i class="fa-solid fa-check"></i> Custom learning paths</li>
+              <li><i class="fa-solid fa-check"></i> API access</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated account manager</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="section__header" data-aos="fade-up">
+          <span class="section__label">FAQ</span>
+          <h2 class="section__title">Frequently Asked Questions</h2>
+          <p class="section__desc">Got questions? We've got answers.</p>
+        </div>
+
+        <div class="faq__list" data-aos="fade-up">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>How do I access my courses after enrolling?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Once you enroll, you'll receive an email with login credentials. Access all your courses instantly from your dashboard on web or mobile — available 24/7.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Are the certificates recognized by employers?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Yes! Ibtisam Academy certificates are verified and recognized by 500+ partner companies. Each certificate includes a unique verification link employers can check.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>What is your refund policy?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>We offer a 14-day money-back guarantee on all plans. If you're not satisfied, contact support within 14 days of purchase for a full refund — no questions asked.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Can I get help from instructors directly?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Pro and Premium members can ask questions during live classes and via the Q&amp;A forum. Premium members also get unlimited 1-on-1 mentor sessions.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Do I need any special software or equipment?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Just a device with internet access — laptop, tablet, or smartphone. Most courses require only a web browser. Specific technical courses may list additional free tools.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Can I switch plans later?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Absolutely! Upgrade or downgrade anytime from your account settings. Changes take effect at the start of your next billing cycle, with prorated adjustments applied automatically.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>Is there a free trial available?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Yes! New students get a 7-day free trial on the Pro plan. Explore live classes, community features, and sample courses before committing.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>How long do I have access to course materials?</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer">
+              <p>All paid plans include lifetime access to enrolled courses. Even if you cancel your subscription, you keep access to everything you've already enrolled in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info" data-aos="fade-right">
+          <span class="section__label section__label--light">Contact Us</span>
+          <h2 class="section__title section__title--light">Let's Start Your Learning Journey</h2>
+          <p class="contact__desc">Have questions or ready to enroll? Reach out — our team responds within 24 hours.</p>
+
+          <ul class="contact__details">
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@ibtisam.academy">hello@ibtisam.academy</a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+18001234567">+1 (800) 123-4567</a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div>
+                <strong>Office</strong>
+                <span>123 Learning Lane, San Francisco, CA 94102</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact__socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap glass-card" data-aos="fade-left">
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us more..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--accent btn--block">Send Message</button>
+            <div class="form-success" id="formSuccess" role="alert" hidden>
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <p>Thank you! Your message has been sent successfully. We'll get back to you soon.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span>Ibtisam Academy</span>
+          </a>
+          <p class="footer__tagline">Learn With a Smile — Anytime, Anywhere. Empowering learners worldwide since 2018.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Popular Courses</h3>
+          <ul class="footer__links">
+            <li><a href="#courses">Web Development</a></li>
+            <li><a href="#courses">Data Science</a></li>
+            <li><a href="#courses">UI/UX Design</a></li>
+            <li><a href="#courses">Digital Marketing</a></li>
+            <li><a href="#courses">Business Analytics</a></li>
+            <li><a href="#courses">Mobile Development</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Newsletter</h3>
+          <p class="footer__newsletter-text">Get course updates, tips, and exclusive offers.</p>
+          <form class="footer__newsletter" id="newsletterForm">
+            <input type="email" placeholder="Your email" aria-label="Email for newsletter" required>
+            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Ibtisam Academy. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
